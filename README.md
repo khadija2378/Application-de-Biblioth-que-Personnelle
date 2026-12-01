@@ -3,6 +3,14 @@
 **MyBook** est une application web pour gérer sa collection personnelle de livres.  
 Elle permet de savoir quels livres vous possédez, où ils sont rangés, à qui vous les avez prêtés et ce que vous avez déjà lu.
 
+
+## Demo
+
+
+
+https://github.com/user-attachments/assets/deafa621-4b67-4be3-b5d2-6e3bd1ffa6e8
+
+
 ---
 
 ## Problème Résolu
@@ -78,14 +86,6 @@ Beaucoup de gens ont des livres chez eux mais ne savent pas :
   - Tableau de bord pour Admin
 
 - Design simple, agréable et responsive.
----
-
-## Demo
-
-
-
-https://github.com/user-attachments/assets/deafa621-4b67-4be3-b5d2-6e3bd1ffa6e8
-
 
 
 ---
